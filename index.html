@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============ SEO ============ -->
+  <title>Inteligencia Artificial en tu Negocio 2027 · Conferencia en Montería | TechCaribe</title>
+  <meta name="description" content="Conferencia para empresarios y profesionales: cómo aplicar inteligencia artificial en ventas, atención y decisiones. Jueves 22 de abril de 2027, 6:00 p.m., Hotel Sinú, Montería.">
+  <meta name="keywords" content="inteligencia artificial, IA para empresas, conferencia, Montería, Córdoba, TechCaribe, automatización, empresarios">
+  <meta name="author" content="Maruel Pacheco">
+  <meta name="theme-color" content="#0D0B14">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230D0B14'/%3E%3Cpath d='M12 27 20 12 29 26Z' fill='none' stroke='%23CEA0F2' stroke-opacity='.6' stroke-width='1.6'/%3E%3Ccircle cx='20' cy='12' r='4.2' fill='%23CEA0F2'/%3E%3Ccircle cx='12' cy='27' r='4.2' fill='%23A0F2A5'/%3E%3Ccircle cx='29' cy='26' r='3.4' fill='%23EDF2A0'/%3E%3C/svg%3E">
+
+  <!-- ============ Open Graph ============ -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="TechCaribe">
+  <meta property="og:title" content="Inteligencia Artificial en tu Negocio 2027">
+  <meta property="og:description" content="Una noche para entender qué puede hacer la IA por tu empresa, con casos reales. 22 de abril de 2027, Hotel Sinú, Montería.">
+  <!-- Reemplazar por la URL absoluta de una imagen 1200x630 al publicar -->
+  <meta property="og:image" content="https://example.com/og-ia-negocio-2027.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Inteligencia Artificial en tu Negocio 2027",
+    "startDate": "2027-04-22T18:00:00-05:00",
+    "endDate": "2027-04-22T21:00:00-05:00",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Hotel Sinú",
+      "address": { "@type": "PostalAddress", "addressLocality": "Montería", "addressRegion": "Córdoba", "addressCountry": "CO" }
+    },
+    "organizer": { "@type": "Organization", "name": "TechCaribe" },
+    "description": "Conferencia sobre inteligencia artificial aplicada para empresarios y profesionales."
+  }
+  </script>
+
+  <!-- ============ Tipografía ============
+       Instrument Serif: titulares elegantes. Hanken Grotesk: texto e interfaz. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* =========================================================
+       1. VARIABLES
+          Fondo noche (neutro derivado de la lavanda) +
+          tres colores del cliente: lavanda (principal), menta (apoyo), limón (detalle)
+       ========================================================= */
+    :root {
+      --night:    #0D0B14;
+      --surface:  #17141F;
+      --surface-2:#211D2B;
+      --line:     rgba(206, 160, 242, .18);
+      --lavender: #CEA0F2;
+      --mint:     #A0F2A5;
+      --lemon:    #EDF2A0;
+      --text:     #F2EEF8;
+      --muted:    #A9A1B8;
+      --error:    #FF9A9A;
+      --wa:       #25D366;
+
+      --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+      --sans: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+      --header-h: 68px;
+      --container: 1160px;
+      --glow: 0 0 22px rgba(206, 160, 242, .35);
+    }
+
+    /* =========================================================
+       2. BASE
+       ========================================================= */
+    *, *::before, *::after { box-sizing: border-box; font-size-adjust: from-font; }
+    html { scroll-behavior: smooth; scroll-padding-top: var(--header-h); -webkit-text-size-adjust: 100%; color-scheme: dark; }
+    body { margin: 0; background: var(--night); color: var(--text); font-family: var(--sans); font-size: 1.0625rem; line-height: 1.65; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    h1, h2, h3, p { margin: 0; }
+    ul, ol { margin: 0; padding: 0; list-style: none; }
+    button, input, select { font: inherit; }
+    :focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; border-radius: 4px; }
+
+    .container { width: min(100% - 2.5rem, var(--container)); margin-inline: auto; }
+    .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .skip-link { position: absolute; left: 1rem; top: -100px; z-index: 200; background: var(--lavender); color: var(--night); padding: .6rem 1rem; border-radius: 8px; font-weight: 700; }
+    .skip-link:focus { top: 1rem; }
+
+    /* Botones: píldora con brillo suave */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; padding: .9rem 1.6rem; border: 0; border-radius: 999px; cursor: pointer; text-decoration: none; font-weight: 700; font-size: 1rem; line-height: 1.1; transition: box-shadow .2s ease, background .2s ease, transform .2s ease; }
+    .btn svg { width: 1.15em; height: 1.15em; flex-shrink: 0; }
+    .btn--primary { background: var(--lavender); color: var(--night); box-shadow: 0 0 0 rgba(206,160,242,0); }
+    .btn--primary:hover { box-shadow: var(--glow); transform: translateY(-1px); }
+    .btn--ghost { background: transparent; color: var(--text); box-shadow: inset 0 0 0 1px rgba(242,238,248,.35); }
+    .btn--ghost:hover { box-shadow: inset 0 0 0 1px var(--lavender); color: var(--lavender); }
+    .btn--wa { background: var(--wa); color: #04301A; }
+    .btn--wa:hover { box-shadow: 0 0 18px rgba(37,211,102,.35); }
+    .btn--block { width: 100%; }
+
+    /* Secciones */
+    .section { padding: 5.5rem 0; position: relative; }
+    .section--alt { background: linear-gradient(180deg, var(--night), #120F1B 30%, #120F1B 70%, var(--night)); }
+    .head { max-width: 640px; margin-bottom: 3rem; }
+    .title { font-family: var(--serif); font-weight: 400; font-size: clamp(2.6rem, 8vw, 4.4rem); line-height: 1; letter-spacing: -.01em; }
+    .lead { margin-top: 1rem; color: var(--muted); font-size: 1.125rem; max-width: 56ch; }
+
+    /* Aparición de secciones: CSS nativo (view timeline) y respaldo con IntersectionObserver */
+    .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .8s ease, transform .8s ease; }
+    .js .reveal.is-visible { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: no-preference) {
+      @supports ((animation-timeline: view()) and (animation-range: entry)) {
+        @keyframes reveal-in { from { opacity: 0; transform: translateY(16px); } }
+        .js .reveal { opacity: 1; transform: none; transition: none; animation: reveal-in linear backwards; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+      }
+    }
+
+    /* =========================================================
+       3. HEADER / NAV
+       ========================================================= */
+    .header { position: fixed; inset: 0 0 auto; z-index: 100; height: var(--header-h); transition: background .3s ease, border-color .3s ease; border-bottom: 1px solid transparent; }
+    .header.is-scrolled, .header.is-open { background: rgba(13, 11, 20, .88); backdrop-filter: blur(12px); border-bottom-color: var(--line); }
+    .header__inner { height: 100%; display: flex; align-items: center; justify-content: space-between; }
+
+    /* Logo TechCaribe: tres nodos conectados (los tres colores) + palabra */
+    .logo { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--text); }
+    .logo__mark { width: 34px; height: 34px; flex-shrink: 0; }
+    .logo__word { font-family: var(--serif); font-size: 1.65rem; line-height: 1; letter-spacing: -.01em; }
+    .logo__word i { font-style: italic; color: var(--lavender); }
+
+    .nav-toggle { display: grid; place-items: center; width: 46px; height: 46px; border: 1px solid rgba(242,238,248,.3); border-radius: 50%; background: transparent; cursor: pointer; }
+    .nav-toggle__bars, .nav-toggle__bars::before, .nav-toggle__bars::after { display: block; width: 18px; height: 2px; background: var(--text); position: relative; transition: transform .25s ease, background .25s; }
+    .nav-toggle__bars::before, .nav-toggle__bars::after { content: ""; position: absolute; left: 0; }
+    .nav-toggle__bars::before { top: -6px; }
+    .nav-toggle__bars::after { top: 6px; }
+    .nav-toggle[aria-expanded="true"] .nav-toggle__bars { background: transparent; }
+    .nav-toggle[aria-expanded="true"] .nav-toggle__bars::before { transform: translateY(6px) rotate(45deg); }
+    .nav-toggle[aria-expanded="true"] .nav-toggle__bars::after { transform: translateY(-6px) rotate(-45deg); }
+
+    .nav { position: fixed; inset: var(--header-h) 0 auto; background: rgba(13, 11, 20, .97); padding: .5rem 1.25rem 1.75rem; border-bottom: 1px solid var(--line); visibility: hidden; opacity: 0; transform: translateY(-8px); transition: opacity .25s, transform .25s, visibility .25s; }
+    .nav.is-open { visibility: visible; opacity: 1; transform: none; }
+    .nav__link { display: block; padding: .8rem 0; text-decoration: none; font-family: var(--serif); font-size: 1.9rem; line-height: 1.1; border-bottom: 1px solid var(--line); color: var(--text); }
+    .nav__link:hover, .nav__link.is-active { color: var(--lavender); }
+    .nav__cta { margin-top: 1.25rem; }
+
+    /* =========================================================
+       4. HERO — campo de datos que se agrupa y se ilumina
+       ========================================================= */
+    .hero { position: relative; overflow: hidden; padding: calc(var(--header-h) + 3rem) 0 4rem; min-height: min(100svh, 860px); display: flex; align-items: flex-end; }
+    /* content-visibility: el navegador deja de pintar el campo cuando está lejos de pantalla
+       y avisa con contentvisibilityautostatechange (ver JS) para pausar la animación */
+    .hero__fieldwrap { position: absolute; inset: 0; content-visibility: auto; contain-intrinsic-size: auto none auto 860px; }
+    .hero__field { position: absolute; inset: 0; width: 100%; height: 100%; }
+    /* Velo para que el texto siempre tenga contraste sobre el campo */
+    .hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(13,11,20,.92) 0%, rgba(13,11,20,.7) 45%, rgba(13,11,20,.15) 100%), linear-gradient(0deg, var(--night) 0%, transparent 35%); }
+    .hero__inner { position: relative; z-index: 1; }
+    .hero__kicker { color: var(--muted); font-size: 1rem; }
+    .hero__kicker b { color: var(--text); font-weight: 600; }
+    .hero__title { margin-top: .9rem; font-family: var(--serif); font-weight: 400; font-size: clamp(3.1rem, 12.5vw, 7.2rem); line-height: .92; letter-spacing: -.02em; max-width: 11ch; }
+    .hero__title .year { display: block; font-style: italic; color: transparent; -webkit-text-stroke: 1px var(--lavender); text-shadow: 0 0 28px rgba(206,160,242,.35); }
+
+    .facts { margin-top: 2rem; display: flex; flex-wrap: wrap; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .fact { flex: 1 1 50%; padding: .9rem 1rem .9rem 0; }
+    .fact + .fact { border-left: 1px solid var(--line); padding-left: 1rem; }
+    .fact:nth-child(3) { flex-basis: 100%; border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
+    .fact small { display: block; color: var(--muted); font-size: .85rem; }
+    .fact strong { font-weight: 600; }
+
+    .hero__bottom { margin-top: 2rem; display: grid; gap: 1.75rem; }
+    .countdown { display: flex; gap: 1.4rem; align-items: flex-end; }
+    .countdown__unit { min-width: 0; }
+    .countdown__num { display: block; font-family: var(--serif); font-size: clamp(2.6rem, 11vw, 4rem); line-height: .9; color: var(--mint); font-variant-numeric: tabular-nums; text-shadow: 0 0 22px rgba(160,242,165,.3); }
+    .countdown__txt { font-size: .85rem; color: var(--muted); }
+    .countdown-done { font-family: var(--serif); font-size: 2.4rem; color: var(--mint); }
+    .hero__actions { display: flex; flex-wrap: wrap; gap: .8rem; }
+
+    /* =========================================================
+       5. POR QUÉ ASISTIR
+       ========================================================= */
+    .benefits { display: grid; gap: 0; border-top: 1px solid var(--line); }
+    .benefit { display: grid; grid-template-columns: 44px 1fr; gap: 1.1rem; padding: 1.8rem 0; border-bottom: 1px solid var(--line); }
+    .benefit svg { width: 36px; height: 36px; color: var(--lavender); filter: drop-shadow(0 0 8px rgba(206,160,242,.45)); }
+    .benefit h3 { font-family: var(--serif); font-weight: 400; font-size: 1.85rem; line-height: 1.05; }
+    .benefit p { margin-top: .45rem; color: var(--muted); max-width: 44ch; }
+
+    /* =========================================================
+       6. AGENDA — horas colgantes y línea luminosa
+       ========================================================= */
+    .legend { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; margin-bottom: 2rem; font-size: .95rem; color: var(--muted); }
+    .legend span { display: inline-flex; align-items: center; gap: .5rem; }
+    .legend i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+    .timeline { --hour-w: 5.2rem; position: relative; max-width: 900px; }
+    .timeline::before { content: ""; position: absolute; top: .4rem; bottom: .4rem; left: calc(var(--hour-w) + 1.1rem); width: 1px; background: linear-gradient(var(--lavender), rgba(206,160,242,.15)); box-shadow: 0 0 10px rgba(206,160,242,.5); }
+    .tl-item { position: relative; display: grid; grid-template-columns: var(--hour-w) 1fr; gap: 0 2.2rem; padding: 1.1rem 0; }
+    .tl-item::before { content: ""; position: absolute; top: 1.85rem; left: calc(var(--hour-w) + 1.1rem - 5px); width: 11px; height: 11px; border-radius: 50%; background: var(--kind, var(--lavender)); box-shadow: 0 0 12px var(--kind, var(--lavender)); }
+    .tl-hour { text-align: right; font-family: var(--serif); font-size: 2.2rem; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; padding-top: .35rem; }
+    .tl-hour small { display: block; font-family: var(--sans); font-size: .8rem; color: var(--muted); margin-top: .2rem; }
+    .tl-kind { font-size: .9rem; font-weight: 600; color: var(--kind, var(--lavender)); }
+    .tl-body h3 { margin-top: .2rem; font-family: var(--serif); font-weight: 400; font-size: clamp(1.6rem, 4.5vw, 2.1rem); line-height: 1.08; }
+    .tl-body p { margin-top: .45rem; color: var(--muted); max-width: 58ch; }
+    .tl-who { margin-top: .8rem !important; display: flex; align-items: center; gap: .6rem; color: var(--text) !important; font-weight: 600; font-size: .95rem; }
+    .tl-who img { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px var(--lavender); }
+    .tl-who .tl-group { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-2); color: var(--lavender); font-size: .85rem; box-shadow: 0 0 0 1px var(--lavender); }
+    .kind-talk  { --kind: var(--lavender); }
+    .kind-case  { --kind: var(--mint); }
+    /* Pausas (networking, cóctel): limón, en una banda tenue */
+    .tl-item--break { --kind: var(--lemon); }
+    .tl-item--break .tl-body { background: rgba(237,242,160,.06); border: 1px dashed rgba(237,242,160,.4); border-radius: 14px; padding: .9rem 1.1rem; }
+    .tl-item--break .tl-hour { color: var(--lemon); }
+    .tl-item--break h3 { font-size: 1.6rem; }
+
+    /* =========================================================
+       7. INVITADOS
+       ========================================================= */
+    .speakers { display: grid; gap: 2.5rem; }
+    .speaker__photo { position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden; background: var(--surface); }
+    .speaker__photo img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) brightness(.72) contrast(1.15); }
+    /* Halo de color en el borde inferior de la foto */
+    .speaker__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, color-mix(in srgb, var(--tone) 55%, transparent) 0%, transparent 55%); mix-blend-mode: screen; }
+    .speaker__photo { box-shadow: 0 0 0 1px color-mix(in srgb, var(--tone) 45%, transparent), 0 18px 40px -24px var(--tone); }
+    .tone-lavender { --tone: var(--lavender); }
+    .tone-mint { --tone: var(--mint); }
+    .tone-lemon { --tone: var(--lemon); }
+    .speaker h3 { margin-top: 1.2rem; font-family: var(--serif); font-weight: 400; font-size: 2.1rem; line-height: 1; }
+    .speaker__role { margin-top: .35rem; color: var(--tone); font-weight: 600; }
+    .speaker__bio { margin-top: .6rem; color: var(--muted); }
+
+    /* =========================================================
+       8. INSCRIPCIÓN
+       ========================================================= */
+    .register { display: grid; gap: 2.5rem; align-items: start; }
+    .includes { margin-top: 1.75rem; display: grid; gap: .7rem; }
+    .includes li { display: flex; gap: .7rem; align-items: flex-start; }
+    .includes svg { width: 20px; height: 20px; color: var(--mint); flex-shrink: 0; margin-top: .25rem; }
+    .seats { margin-top: 2rem; max-width: 420px; }
+    .seats__top { display: flex; justify-content: space-between; color: var(--muted); font-size: .95rem; }
+    .seats__top b { color: var(--text); font-weight: 600; }
+    .seats__bar { margin-top: .5rem; height: 6px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
+    .seats__bar span { display: block; height: 100%; width: 0; border-radius: inherit; background: linear-gradient(90deg, var(--lavender), var(--mint)); box-shadow: 0 0 12px rgba(160,242,165,.5); transition: width 1.4s cubic-bezier(.2,.7,.2,1); }
+    .seats.is-filled .seats__bar span, html:not(.js) .seats__bar span { width: 81%; }
+
+    .form-card { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 1.75rem 1.4rem; }
+    .form-card h3 { font-family: var(--serif); font-weight: 400; font-size: 2.2rem; line-height: 1; }
+    .form-card .hint { margin-top: .4rem; color: var(--muted); font-size: .95rem; }
+    .form { margin-top: 1.5rem; display: grid; gap: 1.1rem; }
+    .field label { display: block; font-weight: 600; font-size: .95rem; margin-bottom: .35rem; }
+    .field input, .field select { width: 100%; padding: .85rem 1rem; border: 1px solid rgba(242,238,248,.22); border-radius: 12px; background: var(--night); color: var(--text); font-size: 1rem; appearance: none; -webkit-appearance: none; transition: border-color .2s, box-shadow .2s; }
+    .field input::placeholder { color: #6F6880; }
+    .field select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23CEA0F2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 1rem center; padding-right: 2.75rem; }
+    .field input:focus, .field select:focus { outline: none; border-color: var(--lavender); box-shadow: 0 0 0 3px rgba(206,160,242,.2); }
+    .field.has-error input, .field.has-error select { border-color: var(--error); }
+    .field__error { display: none; margin-top: .35rem; color: var(--error); font-size: .88rem; font-weight: 600; }
+    .field.has-error .field__error { display: block; }
+    .field--check { display: flex; flex-wrap: wrap; gap: .7rem; align-items: flex-start; }
+    .field--check input { width: 20px; height: 20px; margin-top: .2rem; accent-color: var(--lavender); flex-shrink: 0; }
+    .field--check label { flex: 1; font-weight: 400; font-size: .9rem; color: var(--muted); margin: 0; }
+    .field--check .field__error { flex-basis: 100%; }
+    .demo-inline { margin-top: -.3rem; font-size: .85rem; color: var(--muted); text-align: center; }
+    .or { margin: 1.4rem 0 1rem; text-align: center; color: var(--muted); font-size: .92rem; }
+
+    .success { display: none; padding: .5rem 0; }
+    .success.is-visible { display: block; animation: pop .4s ease-out; }
+    @keyframes pop { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    .success__badge { display: inline-flex; align-items: center; gap: .5rem; color: var(--mint); font-weight: 700; }
+    .success__badge svg { width: 22px; height: 22px; filter: drop-shadow(0 0 6px rgba(160,242,165,.6)); }
+    .success h3 { margin-top: .8rem; }
+    .success p { margin-top: .6rem; color: var(--muted); }
+    .success .btn { margin-top: 1.4rem; }
+
+    /* =========================================================
+       9. UBICACIÓN
+       ========================================================= */
+    .place { display: grid; gap: 2rem; }
+    .place__name { margin-top: 1.4rem; font-family: var(--serif); font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1; }
+    .place__list { margin-top: 1.4rem; display: grid; gap: 1rem; }
+    .place__list li { display: flex; gap: .8rem; }
+    .place__list svg { width: 20px; height: 20px; color: var(--lavender); flex-shrink: 0; margin-top: .25rem; }
+    .place__list small { display: block; color: var(--muted); }
+    .place__actions { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: .8rem; }
+    .map { border-radius: 24px; overflow: hidden; border: 1px solid var(--line); min-height: 320px; background: var(--surface); }
+    .map iframe { width: 100%; height: 100%; min-height: 320px; border: 0; display: block; filter: invert(.92) hue-rotate(200deg) saturate(.6) brightness(.95); }
+
+    /* =========================================================
+       10. PREGUNTAS FRECUENTES
+       ========================================================= */
+    .faq { max-width: 820px; border-top: 1px solid var(--line); }
+    .faq__item { border-bottom: 1px solid var(--line); }
+    .faq__item summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: .9rem; padding: 1.3rem 0; font-size: 1.15rem; font-weight: 600; }
+    .faq__item summary::-webkit-details-marker { display: none; }
+    .faq__icon { position: relative; width: 24px; height: 24px; flex-shrink: 0; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--lavender); }
+    .faq__icon::before, .faq__icon::after { content: ""; position: absolute; left: 50%; top: 50%; width: 10px; height: 1.5px; background: var(--lavender); transform: translate(-50%, -50%); transition: transform .25s ease; }
+    .faq__icon::after { transform: translate(-50%, -50%) rotate(90deg); }
+    .faq__item[open] .faq__icon { box-shadow: inset 0 0 0 1px var(--lavender), 0 0 12px rgba(206,160,242,.5); }
+    .faq__item[open] .faq__icon::after { transform: translate(-50%, -50%) rotate(0); }
+    .faq__item::details-content { interpolate-size: allow-keywords; overflow: clip; contain: layout; }
+    .faq__item:not([open])::details-content { block-size: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .faq__item::details-content { transition: block-size .3s ease-in-out, content-visibility .3s; transition-behavior: allow-discrete; }
+    }
+    .faq__answer { padding: 0 0 1.4rem 2.4rem; color: var(--muted); max-width: 64ch; }
+
+    /* Cierre */
+    .closing { text-align: left; }
+    .closing .title { max-width: 15ch; }
+    .closing p { margin-top: 1rem; color: var(--muted); font-size: 1.1rem; }
+    .closing .btn { margin-top: 1.8rem; }
+
+    /* =========================================================
+       11. FOOTER
+       ========================================================= */
+    .footer { border-top: 1px solid var(--line); padding: 3.5rem 0 6.5rem; color: var(--muted); }
+    .footer__grid { display: grid; gap: 2.25rem; }
+    .footer__about { margin-top: 1rem; max-width: 36ch; }
+    .footer__h { margin-bottom: .9rem; color: var(--text); font-family: var(--serif); font-weight: 400; font-size: 1.5rem; }
+    .socials, .share { display: flex; flex-wrap: wrap; gap: .6rem; }
+    .socials a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(242,238,248,.25); color: var(--text); transition: box-shadow .2s, color .2s; }
+    .socials a:hover { color: var(--lavender); box-shadow: inset 0 0 0 1px var(--lavender), 0 0 14px rgba(206,160,242,.35); }
+    .socials svg { width: 19px; height: 19px; }
+    .share a { display: inline-flex; align-items: center; gap: .5rem; padding: .65rem 1.05rem; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: .95rem; color: #fff; }
+    .share svg { width: 17px; height: 17px; }
+    .share__wa { background: #0E7A3F; }
+    .share__fb { background: #1462CC; }
+    .share a:hover { filter: brightness(1.12); }
+    .demo-note { margin-top: 2rem; font-size: .9rem; }
+    .footer__bottom { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: .4rem; font-size: .92rem; }
+    .footer__bottom strong { color: var(--text); font-weight: 600; }
+
+    /* Botones flotantes */
+    .wa-float { position: fixed; right: 1rem; bottom: 1rem; z-index: 90; width: 58px; height: 58px; border-radius: 50%; background: var(--wa); color: #fff; display: grid; place-items: center; box-shadow: 0 0 16px rgba(37,211,102,.35); transition: transform .2s; }
+    .wa-float:hover { transform: scale(1.06); }
+    .wa-float svg { width: 30px; height: 30px; }
+    .to-top { position: fixed; right: calc(1rem + 6px); bottom: calc(1rem + 58px + .75rem); z-index: 90; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-2); color: var(--lavender); box-shadow: inset 0 0 0 1px var(--lavender), 0 0 14px rgba(206,160,242,.3); opacity: 0; visibility: hidden; transform: translateY(10px); transition: opacity .25s, transform .25s, visibility .25s; }
+    .to-top.is-visible { opacity: 1; visibility: visible; transform: none; }
+    .to-top svg { width: 20px; height: 20px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .js .reveal { opacity: 1; transform: none; }
+    }
+
+    /* =========================================================
+       12. RESPONSIVE
+       ========================================================= */
+    @media (min-width: 640px) {
+      .benefits { grid-template-columns: 1fr 1fr; column-gap: 3rem; }
+      .fact { flex: 1 1 0; }
+      .fact:nth-child(3) { flex-basis: 0; border-left: 1px solid var(--line); padding-left: 1rem; border-top: 0; }
+      .speakers { grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
+      .timeline { --hour-w: 6.4rem; }
+      .tl-hour { font-size: 2.8rem; }
+      .form-card { padding: 2.25rem; }
+      .footer__bottom { flex-direction: row; justify-content: space-between; }
+    }
+    @media (min-width: 980px) {
+      :root { --header-h: 76px; }
+      .section { padding: 7.5rem 0; }
+      .nav-toggle { display: none; }
+      .nav { position: static; visibility: visible; opacity: 1; transform: none; background: none; padding: 0; border: 0; display: flex; align-items: center; gap: 2rem; }
+      .nav ul { display: flex; gap: 1.6rem; }
+      .nav__link { border: 0; padding: .3rem 0; font-family: var(--sans); font-size: .98rem; font-weight: 500; color: var(--muted); }
+      .nav__cta { margin-top: 0; padding: .7rem 1.3rem; }
+      .hero__bottom { grid-template-columns: auto 1fr; align-items: end; gap: 3rem; }
+      .hero__actions { justify-content: flex-end; }
+      .facts { max-width: 760px; }
+      .speakers .speaker:nth-child(2) { margin-top: 4rem; }
+      .register { grid-template-columns: 1fr 1.05fr; gap: 5rem; }
+      .register__intro { position: sticky; top: calc(var(--header-h) + 2rem); }
+      .place { grid-template-columns: .8fr 1.2fr; gap: 3.5rem; align-items: stretch; }
+      .map, .map iframe { min-height: 440px; }
+      .footer__grid { grid-template-columns: 1.4fr 1fr 1fr; }
+      .footer { padding-bottom: 3rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+
+  <!-- =========================================================
+       HEADER / MENÚ FIJO
+       ========================================================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M12 27 20 12 29 26Z" fill="none" stroke="#CEA0F2" stroke-opacity=".55" stroke-width="1.4"/>
+          <circle cx="20" cy="12" r="4.2" fill="#CEA0F2"/>
+          <circle cx="12" cy="27" r="4.2" fill="#A0F2A5"/>
+          <circle cx="29" cy="26" r="3.4" fill="#EDF2A0"/>
+        </svg>
+        <span class="logo__word">Tech<i>Caribe</i></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span class="nav-toggle__bars"></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <ul>
+          <li><a class="nav__link" href="#evento">La conferencia</a></li>
+          <li><a class="nav__link" href="#agenda">Agenda</a></li>
+          <li><a class="nav__link" href="#invitados">Invitados</a></li>
+          <li><a class="nav__link" href="#ubicacion">Ubicación</a></li>
+          <li><a class="nav__link" href="#faq">Preguntas</a></li>
+        </ul>
+        <a href="#inscripcion" class="btn btn--primary nav__cta">Inscribirme</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- =========================================================
+         HERO
+         ========================================================= -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__fieldwrap" id="fieldWrap"><canvas class="hero__field" id="field" aria-hidden="true"></canvas></div>
+      <div class="container hero__inner">
+        <p class="hero__kicker">Conferencia de <b>TechCaribe</b> para empresarios y profesionales</p>
+        <h1 class="hero__title" id="hero-title">Inteligencia Artificial en tu Negocio <span class="year">2027</span></h1>
+
+        <div class="facts">
+          <p class="fact"><small>Fecha</small><strong>Jueves 22 de abril</strong></p>
+          <p class="fact"><small>Hora</small><strong>6:00 a 9:00 p.m.</strong></p>
+          <p class="fact"><small>Lugar</small><strong>Hotel Sinú, Montería</strong></p>
+        </div>
+
+        <div class="hero__bottom">
+          <div>
+            <p class="sr-only" id="countdown-label">Tiempo que falta para la conferencia</p>
+            <div class="countdown" id="countdown" role="timer" aria-labelledby="countdown-label">
+              <div class="countdown__unit"><span class="countdown__num" data-unit="days">--</span><span class="countdown__txt">días</span></div>
+              <div class="countdown__unit"><span class="countdown__num" data-unit="hours">--</span><span class="countdown__txt">horas</span></div>
+              <div class="countdown__unit"><span class="countdown__num" data-unit="minutes">--</span><span class="countdown__txt">min</span></div>
+              <div class="countdown__unit"><span class="countdown__num" data-unit="seconds">--</span><span class="countdown__txt">seg</span></div>
+            </div>
+            <p class="countdown-done" id="countdownDone" hidden>La conferencia está en curso</p>
+          </div>
+          <div class="hero__actions">
+            <a href="#inscripcion" class="btn btn--primary">Inscribirme</a>
+            <a href="#agenda" class="btn btn--ghost">Ver la agenda</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         POR QUÉ ASISTIR
+         ========================================================= -->
+    <section class="section" id="evento" aria-labelledby="evento-title">
+      <div class="container reveal">
+        <div class="head">
+          <h2 class="title" id="evento-title">Menos ruido sobre IA, más decisiones</h2>
+          <p class="lead">Tres horas para ver qué funciona hoy en empresas como la tuya, cuánto cuesta y por dónde empezar. Sin tecnicismos y con casos de la región.</p>
+        </div>
+        <ul class="benefits">
+          <li class="benefit">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>
+            <div><h3>Casos con resultados</h3><p>Empresas del Caribe que ya usan IA en ventas y atención, con cifras de antes y después.</p></div>
+          </li>
+          <li class="benefit">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 9h6M7 13h10"/><path d="M8 22h8"/></svg>
+            <div><h3>Herramientas para el lunes</h3><p>Una lista de herramientas probadas, qué hace cada una y cuánto cuesta al mes.</p></div>
+          </li>
+          <li class="benefit">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+            <div><h3>Datos bajo control</h3><p>Qué información puedes compartir con una IA y qué exige la ley colombiana de datos personales.</p></div>
+          </li>
+          <li class="benefit">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 20c0-3 2.2-5 5-5s5 2 5 5M11 20c0-3 2.2-5 5-5s5 2 5 5"/></svg>
+            <div><h3>Contactos que valen</h3><p>Cóctel de cierre con directivos, proveedores y otros empresarios de Córdoba.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         AGENDA
+         ========================================================= -->
+    <section class="section section--alt" id="agenda" aria-labelledby="agenda-title">
+      <div class="container">
+        <div class="head reveal">
+          <h2 class="title" id="agenda-title">La noche, paso a paso</h2>
+          <p class="lead">Seis momentos en tres horas, del panorama general al plan concreto.</p>
+        </div>
+
+        <div class="legend" aria-hidden="true">
+          <span><i style="background:var(--lavender);box-shadow:0 0 8px var(--lavender)"></i>Conferencia</span>
+          <span><i style="background:var(--mint);box-shadow:0 0 8px var(--mint)"></i>Caso práctico</span>
+          <span><i style="background:var(--lemon);box-shadow:0 0 8px var(--lemon)"></i>Pausa</span>
+        </div>
+
+        <ol class="timeline reveal">
+          <li class="tl-item tl-item--break">
+            <time class="tl-hour" datetime="2027-04-22T18:00">6:00<small>p.m.</small></time>
+            <div class="tl-body">
+              <span class="tl-kind">Pausa</span>
+              <h3>Registro y bebida de bienvenida</h3>
+              <p>Recoge tu escarapela y la guía de herramientas impresa.</p>
+            </div>
+          </li>
+          <li class="tl-item kind-talk">
+            <time class="tl-hour" datetime="2027-04-22T18:30">6:30<small>p.m.</small></time>
+            <div class="tl-body">
+              <span class="tl-kind">Conferencia</span>
+              <h3>Qué puede hacer la IA por tu negocio en 2027</h3>
+              <p>El panorama real, sin exageraciones: dónde ahorra tiempo, dónde vende más y dónde todavía no conviene.</p>
+              <p class="tl-who"><img src="https://i.pravatar.cc/300?img=32" alt="" loading="lazy" width="32" height="32"> Valentina Rosales</p>
+            </div>
+          </li>
+          <li class="tl-item kind-case">
+            <time class="tl-hour" datetime="2027-04-22T19:15">7:15<small>p.m.</small></time>
+            <div class="tl-body">
+              <span class="tl-kind">Caso práctico</span>
+              <h3>Atención al cliente con IA en WhatsApp</h3>
+              <p>Cómo una cadena de almacenes de Montería responde el 70 % de los mensajes sin perder el trato cercano.</p>
+              <p class="tl-who"><img src="https://i.pravatar.cc/300?img=59" alt="" loading="lazy" width="32" height="32"> Santiago Medina</p>
+            </div>
+          </li>
+          <li class="tl-item tl-item--break">
+            <time class="tl-hour" datetime="2027-04-22T19:50">7:50<small>p.m.</small></time>
+            <div class="tl-body">
+              <span class="tl-kind">Pausa</span>
+              <h3>Pausa de networking</h3>
+              <p>Pasabocas y quince minutos para conversar con los invitados.</p>
+            </div>
+          </li>
+          <li class="tl-item kind-talk">
+            <time class="tl-hour" datetime="2027-04-22T20:05">8:05<small>p.m.</small></time>
+            <div class="tl-body">
+              <span class="tl-kind">Conferencia</span>
+              <h3>Tus datos, la IA y la ley</h3>
+              <p>Qué puedes subir a una herramienta de IA, qué contratos revisar y cómo cumplir la Ley 1581.</p>
+              <p class="tl-who"><img src="https://i.pravatar.cc/300?img=44" alt="" loading="lazy" width="32" height="32"> Laura Espinosa</p>
+            </div>
+          </li>
+          <li class="tl-item kind-case">
+            <time class="tl-hour" datetime="2027-04-22T20:40">8:40<small>p.m.</small></time>
+            <div class="tl-body">
+              <span class="tl-kind">Caso práctico</span>
+              <h3>Panel abierto y cóctel de cierre</h3>
+              <p>Tus preguntas a los tres invitados y un plan de 90 días para empezar. Luego, cóctel.</p>
+              <p class="tl-who"><span class="tl-group" aria-hidden="true">3</span> Todos los invitados</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         INVITADOS
+         ========================================================= -->
+    <section class="section" id="invitados" aria-labelledby="invitados-title">
+      <div class="container">
+        <div class="head reveal">
+          <h2 class="title" id="invitados-title">Quiénes hablan</h2>
+          <p class="lead">Tres perfiles que se complementan: estrategia, implementación y legalidad.</p>
+        </div>
+        <div class="speakers reveal">
+          <article class="speaker tone-lavender">
+            <div class="speaker__photo"><img src="https://i.pravatar.cc/300?img=32" alt="Retrato de Valentina Rosales" loading="lazy" width="300" height="300"></div>
+            <h3>Valentina Rosales</h3>
+            <p class="speaker__role">Directora de IA aplicada en Nodo Analítica</p>
+            <p class="speaker__bio">Ha llevado proyectos de IA a bancos y cadenas de retail en Colombia. Explica la tecnología en el idioma de quien toma decisiones.</p>
+          </article>
+          <article class="speaker tone-mint">
+            <div class="speaker__photo"><img src="https://i.pravatar.cc/300?img=59" alt="Retrato de Santiago Medina" loading="lazy" width="300" height="300"></div>
+            <h3>Santiago Medina</h3>
+            <p class="speaker__role">Fundador de Atiende.ai</p>
+            <p class="speaker__bio">Su empresa automatiza la atención por WhatsApp de más de 300 negocios de la costa. Mostrará el sistema funcionando en vivo.</p>
+          </article>
+          <article class="speaker tone-lemon">
+            <div class="speaker__photo"><img src="https://i.pravatar.cc/300?img=44" alt="Retrato de Laura Espinosa" loading="lazy" width="300" height="300"></div>
+            <h3>Laura Espinosa</h3>
+            <p class="speaker__role">Abogada en protección de datos y tecnología</p>
+            <p class="speaker__bio">Asesora a empresas en contratos de software y cumplimiento de la Ley 1581. Traerá una lista de chequeo para usar IA sin riesgos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         INSCRIPCIÓN
+         ========================================================= -->
+    <section class="section section--alt" id="inscripcion" aria-labelledby="inscripcion-title">
+      <div class="container register">
+        <div class="register__intro reveal">
+          <h2 class="title" id="inscripcion-title">Reserva tu lugar</h2>
+          <p class="lead">El aforo del salón es limitado. Te enviamos la confirmación y el código de acceso a tu correo.</p>
+          <ul class="includes">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Tres conferencias y un panel abierto</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Guía impresa de herramientas de IA con precios</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Bebida de bienvenida y cóctel de cierre</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Acceso a las presentaciones después del evento</li>
+          </ul>
+          <div class="seats">
+            <p class="seats__top"><span>Lugares reservados</span><b>162 de 200</b></p>
+            <div class="seats__bar" role="progressbar" aria-label="Lugares reservados" aria-valuemin="0" aria-valuemax="200" aria-valuenow="162"><span></span></div>
+          </div>
+        </div>
+
+        <div class="form-card reveal">
+          <div id="formWrap">
+            <h3>Tus datos</h3>
+            <p class="hint">Todos los campos son obligatorios.</p>
+            <form class="form" id="registerForm" novalidate>
+              <div class="field">
+                <label for="name">Nombre completo</label>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Carlos Andrés Gómez" data-error="name-error">
+                <p class="field__error" id="name-error">Escribe tu nombre y tu apellido.</p>
+              </div>
+              <div class="field">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="nombre@empresa.com" data-error="email-error">
+                <p class="field__error" id="email-error">Escribe un correo con el formato nombre@empresa.com.</p>
+              </div>
+              <div class="field">
+                <label for="phone">Celular o WhatsApp</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="300 123 4567" data-error="phone-error">
+                <p class="field__error" id="phone-error">Escribe un celular de 10 dígitos que empiece por 3.</p>
+              </div>
+              <div class="field">
+                <label for="source">¿Cómo te enteraste de la conferencia?</label>
+                <select id="source" name="source" data-error="source-error">
+                  <option value="">Elige una opción</option>
+                  <option>LinkedIn</option>
+                  <option>Instagram</option>
+                  <option>WhatsApp</option>
+                  <option>Me lo recomendó un colega</option>
+                  <option>Gremio o cámara de comercio</option>
+                  <option>Otro</option>
+                </select>
+                <p class="field__error" id="source-error">Elige cómo te enteraste.</p>
+              </div>
+              <div class="field field--check">
+                <input type="checkbox" id="consent" name="consent" data-error="consent-error">
+                <label for="consent">Autorizo el tratamiento de mis datos para recibir información de la conferencia, según la Ley 1581 de 2012.</label>
+                <p class="field__error" id="consent-error">Marca la autorización para reservar tu lugar.</p>
+              </div>
+              <button type="submit" class="btn btn--primary btn--block" id="submitBtn">Reservar mi lugar</button>
+              <p class="demo-inline">Demo de portafolio: este formulario no envía tus datos.</p>
+            </form>
+          </div>
+
+          <div class="success" id="successMsg" role="status" aria-live="polite" tabindex="-1">
+            <p class="success__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="16 9 10.5 15 8 12.5"/></svg>Lugar reservado</p>
+            <h3>Te esperamos el 22 de abril, <span id="successName"></span></h3>
+            <p>En el sitio real, aquí te llegaría un correo con la confirmación y tu código de acceso.</p>
+            <button type="button" class="btn btn--ghost" id="resetForm">Reservar otro lugar</button>
+          </div>
+
+          <p class="or">¿Prefieres escribirnos?</p>
+          <a class="btn btn--wa btn--block" data-wa target="_blank" rel="noopener" href="#">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.76 4.88-1.28A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-2.9.76.78-2.83-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.86 2.04 4.76 4.76 0 0 0 1 2.53 10.9 10.9 0 0 0 4.17 3.68c1.55.67 2.16.73 2.93.61.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.15-1.17-.06-.1-.22-.16-.46-.28z"/></svg>
+            Inscribirme por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         UBICACIÓN + GOOGLE CALENDAR
+         ========================================================= -->
+    <section class="section" id="ubicacion" aria-labelledby="ubicacion-title">
+      <div class="container place">
+        <div class="reveal">
+          <h2 class="title" id="ubicacion-title">Dónde nos vemos</h2>
+          <p class="place__name">Hotel Sinú</p>
+          <ul class="place__list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <address style="font-style:normal">Salón principal, Hotel Sinú<small>Montería, Córdoba, Colombia</small></address>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Jueves 22 de abril de 2027<small>Registro desde las 5:30 p.m. Vestimenta: casual de negocios.</small></span>
+            </li>
+          </ul>
+          <div class="place__actions">
+            <a class="btn btn--primary" id="calendarBtn" target="_blank" rel="noopener" href="#">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Agregar a Google Calendar
+            </a>
+            <a class="btn btn--ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Sinu+Monteria+Cordoba+Colombia">Cómo llegar</a>
+          </div>
+        </div>
+        <div class="map reveal">
+          <iframe title="Mapa del Hotel Sinú en Montería" src="https://www.google.com/maps?q=Hotel+Sinu+Monteria+Cordoba+Colombia&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PREGUNTAS FRECUENTES + CIERRE
+         ========================================================= -->
+    <section class="section section--alt" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="head reveal">
+          <h2 class="title" id="faq-title">Preguntas frecuentes</h2>
+        </div>
+        <div class="faq reveal">
+          <details class="faq__item">
+            <summary><span class="faq__icon" aria-hidden="true"></span>¿Necesito saber de tecnología?</summary>
+            <p class="faq__answer">No. Las charlas están pensadas para quienes dirigen un negocio o un área, no para programadores. Todo se explica con ejemplos de empresas reales.</p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="faq__icon" aria-hidden="true"></span>¿Puedo ir con alguien de mi equipo?</summary>
+            <p class="faq__answer">Sí. Cada persona debe inscribirse por separado para recibir su código de acceso. Si son tres o más de la misma empresa, escríbenos por WhatsApp.</p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="faq__icon" aria-hidden="true"></span>¿Hay parqueadero?</summary>
+            <p class="faq__answer">El hotel tiene parqueadero para huéspedes y visitantes, sujeto a disponibilidad. Te recomendamos llegar desde las 5:30 p.m.</p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="faq__icon" aria-hidden="true"></span>¿Compartirán las presentaciones?</summary>
+            <p class="faq__answer">Sí. Al día siguiente enviamos a los asistentes las presentaciones y la guía de herramientas en formato digital.</p>
+          </details>
+        </div>
+
+        <div class="closing reveal" style="margin-top:6rem">
+          <h2 class="title">Una noche para decidir qué hará la IA en tu empresa</h2>
+          <p>Quedan 38 lugares para el 22 de abril.</p>
+          <a href="#inscripcion" class="btn btn--primary">Inscribirme</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="#inicio" class="logo">
+            <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M12 27 20 12 29 26Z" fill="none" stroke="#CEA0F2" stroke-opacity=".55" stroke-width="1.4"/><circle cx="20" cy="12" r="4.2" fill="#CEA0F2"/><circle cx="12" cy="27" r="4.2" fill="#A0F2A5"/><circle cx="29" cy="26" r="3.4" fill="#EDF2A0"/></svg>
+            <span class="logo__word">Tech<i>Caribe</i></span>
+          </a>
+          <p class="footer__about">Comunidad de tecnología e innovación para las empresas del Caribe colombiano.</p>
+        </div>
+        <div>
+          <h2 class="footer__h">Síguenos</h2>
+          <!-- Reemplazar los href por los perfiles reales -->
+          <div class="socials">
+            <a href="#" aria-label="LinkedIn de TechCaribe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+            <a href="#" aria-label="Instagram de TechCaribe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Facebook de TechCaribe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="YouTube de TechCaribe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10 9 15 12 10 15" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h2 class="footer__h">Comparte la conferencia</h2>
+          <div class="share">
+            <a class="share__wa" id="shareWa" target="_blank" rel="noopener" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.76 4.88-1.28A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-2.9.76.78-2.83-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>WhatsApp</a>
+            <a class="share__fb" id="shareFb" target="_blank" rel="noopener" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>Facebook</a>
+          </div>
+        </div>
+      </div>
+      <p class="demo-note">Proyecto de portafolio: la conferencia, los invitados y las cifras son de ejemplo.</p>
+      <div class="footer__bottom">
+        <span>© <span id="year">2027</span> TechCaribe</span>
+        <span>Sitio desarrollado por <strong>Maruel Pacheco</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Volver arriba -->
+  <a class="to-top" id="toTop" href="#inicio" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+  </a>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a class="wa-float" data-wa target="_blank" rel="noopener" href="#" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.76 4.88-1.28A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-2.9.76.78-2.83-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.86 2.04 4.76 4.76 0 0 0 1 2.53 10.9 10.9 0 0 0 4.17 3.68c1.55.67 2.16.73 2.93.61.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.15-1.17-.06-.1-.22-.16-.46-.28z"/></svg>
+  </a>
+
+  <script>
+    /* =========================================================
+       0. CONFIGURACIÓN DEL EVENTO
+       ========================================================= */
+    document.documentElement.classList.add('js');
+
+    const EVENT = {
+      title: 'Inteligencia Artificial en tu Negocio 2027',
+      start: new Date('2027-04-22T18:00:00-05:00'), // hora de Colombia (UTC-5)
+      calStart: '20270422T180000',
+      calEnd: '20270422T210000',
+      timezone: 'America/Bogota',
+      location: 'Hotel Sinú, Montería, Córdoba, Colombia',
+      details: 'Conferencia de TechCaribe para empresarios y profesionales: IA en ventas, atención al cliente y manejo de datos. Más información: '
+    };
+    // Número del organizador en formato internacional, sin "+" ni espacios (ej. '573001234567').
+    // Vacío = el botón abre WhatsApp con el mensaje escrito y el visitante elige el contacto (modo demo).
+    const WA_NUMBER = '';
+    const WA_MESSAGE = 'Hola, TechCaribe 👋 Quiero inscribirme a la conferencia "Inteligencia Artificial en tu Negocio 2027" del jueves 22 de abril en el Hotel Sinú. ¿Me ayudan con el proceso?';
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* =========================================================
+       1. MENÚ + BOTÓN VOLVER ARRIBA
+       ========================================================= */
+    const header = document.getElementById('header');
+    const nav = document.getElementById('nav');
+    const navToggle = document.getElementById('navToggle');
+    const toTop = document.getElementById('toTop');
+
+    const onScroll = () => {
+      header.classList.toggle('is-scrolled', window.scrollY > 20);
+      toTop.classList.toggle('is-visible', window.scrollY > 600);
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    function setMenu(open) {
+      nav.classList.toggle('is-open', open);
+      header.classList.toggle('is-open', open);
+      navToggle.setAttribute('aria-expanded', String(open));
+      navToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    }
+    navToggle.addEventListener('click', () => setMenu(!nav.classList.contains('is-open')));
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+    matchMedia('(min-width: 980px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+
+    /* =========================================================
+       2. ENLACE ACTIVO SEGÚN LA SECCIÓN VISIBLE
+       ========================================================= */
+    const navLinks = [...document.querySelectorAll('.nav__link')];
+    const sectionObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach(l => l.classList.toggle('is-active', l.getAttribute('href') === '#' + entry.target.id));
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    navLinks.forEach(l => { const s = document.querySelector(l.getAttribute('href')); if (s) sectionObserver.observe(s); });
+
+    /* =========================================================
+       3. HERO: campo de datos que se agrupa en tres racimos de luz
+          (el único efecto animado de la página; estático con movimiento reducido)
+       ========================================================= */
+    {
+      const canvas = document.getElementById('field');
+      const ctx = canvas.getContext('2d');
+      const COLORS = [[206, 160, 242], [160, 242, 165], [237, 242, 160]]; // lavanda, menta, limón
+      let W = 0, H = 0, dots = [], clusters = [], pointer = null, t0 = performance.now(), running = false, rafId = 0;
+
+      // Pseudoaleatorio con semilla para que el campo sea siempre el mismo
+      let seed = 7;
+      const rand = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+
+      function layout() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        W = canvas.clientWidth; H = canvas.clientHeight;
+        canvas.width = W * dpr; canvas.height = H * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const wide = W > 900;
+        // Racimos a la derecha en escritorio; arriba a la derecha en móvil
+        clusters = wide
+          ? [{ x: .70, y: .36, r: .21, c: 0 }, { x: .87, y: .62, r: .16, c: 1 }, { x: .74, y: .80, r: .10, c: 2 }]
+          : [{ x: .72, y: .20, r: .30, c: 0 }, { x: .95, y: .38, r: .22, c: 1 }, { x: .50, y: .34, r: .16, c: 2 }];
+        clusters.forEach(k => { k.px = k.x * W; k.py = k.y * H; k.pr = k.r * Math.max(W, H); });
+        const gap = wide ? 22 : 18;
+        dots = []; seed = 7;
+        for (let y = gap / 2; y < H; y += gap) {
+          for (let x = gap / 2; x < W; x += gap) {
+            dots.push({ x: x + (rand() - .5) * 4, y: y + (rand() - .5) * 4, ph: rand() * Math.PI * 2 });
+          }
+        }
+      }
+
+      function draw(now) {
+        const intro = reducedMotion ? 1 : Math.min(1, (now - t0) / 1800);
+        const ease = 1 - Math.pow(1 - intro, 3);
+        ctx.clearRect(0, 0, W, H);
+        for (const d of dots) {
+          let best = 0, col = COLORS[0], pullX = 0, pullY = 0;
+          for (const k of clusters) {
+            const dx = k.px - d.x, dy = k.py - d.y, dist = Math.hypot(dx, dy);
+            const v = Math.max(0, 1 - dist / k.pr);
+            if (v > best) { best = v; col = COLORS[k.c]; pullX = dx; pullY = dy; }
+          }
+          // Los puntos cercanos se acercan al centro de su racimo (agrupación)
+          const pull = best * best * .28 * ease;
+          let x = d.x + pullX * pull, y = d.y + pullY * pull;
+          let glow = best * ease;
+          if (!reducedMotion) glow *= .85 + .15 * Math.sin(now / 900 + d.ph);
+          if (pointer) {
+            const pd = Math.hypot(pointer.x - x, pointer.y - y);
+            glow = Math.max(glow, Math.max(0, 1 - pd / 140) * .9);
+          }
+          const a = .14 + Math.min(1, glow * 1.25) * .86;
+          const r = 1 + glow * 2.6;
+          ctx.fillStyle = glow > .05 ? `rgba(${col[0]},${col[1]},${col[2]},${a})` : 'rgba(169,161,184,.16)';
+          if (glow > .35) { ctx.shadowColor = `rgba(${col[0]},${col[1]},${col[2]},.95)`; ctx.shadowBlur = 14 * glow; }
+          else ctx.shadowBlur = 0;
+          ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.shadowBlur = 0;
+      }
+
+      function loop(now) { draw(now); if (running) rafId = requestAnimationFrame(loop); }
+      function start() { if (reducedMotion || running) return; running = true; rafId = requestAnimationFrame(loop); }
+      function stop() { running = false; cancelAnimationFrame(rafId); }
+
+      const fieldResize = new ResizeObserver(() => { layout(); draw(performance.now()); });
+      fieldResize.observe(canvas);
+      // Pausar la animación cuando el navegador deja de pintar el hero
+      const wrap = document.getElementById('fieldWrap');
+      if ('contentVisibility' in document.documentElement.style) {
+        wrap.addEventListener('contentvisibilityautostatechange', e => { e.skipped ? stop() : start(); });
+        start();
+      } else {
+        const fieldVisible = new IntersectionObserver(([e]) => { e.isIntersecting ? start() : stop(); }, { rootMargin: '200px' });
+        fieldVisible.observe(wrap);
+      }
+
+      if (!reducedMotion) {
+        const hero = document.getElementById('inicio');
+        hero.addEventListener('pointermove', e => { const b = canvas.getBoundingClientRect(); pointer = { x: e.clientX - b.left, y: e.clientY - b.top }; });
+        hero.addEventListener('pointerleave', () => { pointer = null; });
+      }
+    }
+
+    /* =========================================================
+       4. CUENTA REGRESIVA
+       ========================================================= */
+    const units = {};
+    ['days', 'hours', 'minutes', 'seconds'].forEach(u => units[u] = document.querySelector(`[data-unit="${u}"]`));
+    const pad = n => String(n).padStart(2, '0');
+    let countdownTimer;
+    function updateCountdown() {
+      const diff = EVENT.start.getTime() - Date.now();
+      if (diff <= 0) {
+        document.getElementById('countdown').hidden = true;
+        document.getElementById('countdownDone').hidden = false;
+        clearInterval(countdownTimer);
+        return;
+      }
+      const s = Math.floor(diff / 1000);
+      units.days.textContent = Math.floor(s / 86400);
+      units.hours.textContent = pad(Math.floor((s % 86400) / 3600));
+      units.minutes.textContent = pad(Math.floor((s % 3600) / 60));
+      units.seconds.textContent = pad(s % 60);
+    }
+    updateCountdown();
+    countdownTimer = setInterval(updateCountdown, 1000);
+
+    /* =========================================================
+       5. APARICIÓN DE SECCIONES (respaldo con IntersectionObserver)
+       ========================================================= */
+    const revealEls = document.querySelectorAll('.reveal');
+    const nativeScrollAnim = CSS.supports('(animation-timeline: view()) and (animation-range: entry)');
+    if (nativeScrollAnim) {
+      revealEls.forEach(el => el.classList.add('is-visible')); // el CSS nativo hace la animación
+    } else if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) { entry.target.classList.add('is-visible'); obs.unobserve(entry.target); }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+      revealEls.forEach(el => revealObserver.observe(el));
+    } else {
+      revealEls.forEach(el => el.classList.add('is-visible'));
+    }
+
+    const seats = document.querySelector('.seats');
+    const seatsObserver = new IntersectionObserver((entries, obs) => {
+      if (entries[0].isIntersecting) { seats.classList.add('is-filled'); obs.disconnect(); }
+    }, { threshold: 0.6 });
+    seatsObserver.observe(seats);
+
+    /* =========================================================
+       6. WHATSAPP, GOOGLE CALENDAR Y COMPARTIR
+       ========================================================= */
+    const waUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(WA_MESSAGE)}`;
+    document.querySelectorAll('[data-wa]').forEach(a => a.href = waUrl);
+
+    const pageUrl = window.location.href.split('#')[0];
+    const calParams = new URLSearchParams({
+      action: 'TEMPLATE',
+      text: EVENT.title,
+      dates: `${EVENT.calStart}/${EVENT.calEnd}`,
+      ctz: EVENT.timezone,
+      details: EVENT.details + pageUrl,
+      location: EVENT.location
+    });
+    document.getElementById('calendarBtn').href = `https://calendar.google.com/calendar/render?${calParams}`;
+
+    const shareText = `Mira esta conferencia: "${EVENT.title}", jueves 22 de abril en el Hotel Sinú, Montería. Inscríbete aquí: ${pageUrl}`;
+    document.getElementById('shareWa').href = `https://wa.me/?text=${encodeURIComponent(shareText)}`;
+    document.getElementById('shareFb').href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(pageUrl)}`;
+
+    /* 7. ACORDEÓN: <details> nativo, sin JS (se permiten varias preguntas abiertas) */
+
+    /* =========================================================
+       8. FORMULARIO: validación accesible y mensaje de éxito
+       ========================================================= */
+    const form = document.getElementById('registerForm');
+    const formWrap = document.getElementById('formWrap');
+    const successMsg = document.getElementById('successMsg');
+    const submitBtn = document.getElementById('submitBtn');
+
+    const validators = {
+      name: v => /^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ' ]{3,}$/.test(v.trim()) && v.trim().split(/\s+/).length >= 2,
+      email: v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()),
+      phone: v => /^3\d{9}$/.test(v.replace(/[\s\-()]/g, '').replace(/^\+?57/, '')),
+      source: v => v !== '',
+      consent: (_, el) => el.checked
+    };
+
+    // El error se enlaza con aria-describedby solo mientras se muestra
+    function linkError(el, shown) {
+      const errorId = el.dataset.error;
+      const ids = (el.getAttribute('aria-describedby') || '').split(/\s+/).filter(id => id && id !== errorId);
+      if (shown) ids.push(errorId);
+      if (ids.length) el.setAttribute('aria-describedby', ids.join(' '));
+      else el.removeAttribute('aria-describedby');
+    }
+
+    // Una sola región "polite" anuncia el error al salir del campo
+    const announcer = document.createElement('div');
+    announcer.className = 'sr-only';
+    announcer.setAttribute('aria-live', 'polite');
+    document.body.append(announcer);
+    let announceTimer;
+    function announceError(el) {
+      clearTimeout(announceTimer);
+      announcer.textContent = '';
+      const label = el.labels?.[0]?.textContent.trim() || '';
+      const msg = document.getElementById(el.dataset.error).textContent.trim();
+      announceTimer = setTimeout(() => { announcer.textContent = `${label}: ${msg}`; }, 500);
+    }
+
+    function validateField(el, announce = false) {
+      const ok = validators[el.name](el.value, el);
+      const wasInvalid = el.getAttribute('aria-invalid') === 'true';
+      el.closest('.field').classList.toggle('has-error', !ok);
+      el.setAttribute('aria-invalid', String(!ok));
+      linkError(el, !ok);
+      if (!ok && announce && !wasInvalid) announceError(el);
+      return ok;
+    }
+
+    Object.keys(validators).forEach(name => {
+      const el = form.elements[name];
+      el.setAttribute('aria-invalid', 'false');
+      el.addEventListener('blur', () => { if (el.value || el.type === 'checkbox') validateField(el, true); });
+      el.addEventListener('input', () => { if (el.closest('.field').classList.contains('has-error')) validateField(el); });
+      el.addEventListener('change', () => validateField(el, true));
+    });
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const fields = Object.keys(validators).map(n => form.elements[n]);
+      const results = fields.map(f => validateField(f));
+      const firstInvalid = fields[results.indexOf(false)];
+      if (firstInvalid) { firstInvalid.focus(); return; }
+
+      // Envío simulado: aquí se conectaría un backend, Google Sheets, etc.
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Reservando…';
+      setTimeout(() => {
+        document.getElementById('successName').textContent = form.elements.name.value.trim().split(/\s+/)[0];
+        formWrap.hidden = true;
+        successMsg.classList.add('is-visible');
+        successMsg.focus();
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Reservar mi lugar';
+      }, 900);
+    });
+
+    document.getElementById('resetForm').addEventListener('click', () => {
+      form.reset();
+      form.querySelectorAll('.field').forEach(f => f.classList.remove('has-error'));
+      Object.keys(validators).forEach(n => { form.elements[n].setAttribute('aria-invalid', 'false'); linkError(form.elements[n], false); });
+      successMsg.classList.remove('is-visible');
+      formWrap.hidden = false;
+      form.elements.name.focus();
+    });
+
+    /* 9. AÑO EN EL FOOTER */
+    document.getElementById('year').textContent = Math.max(new Date().getFullYear(), 2027);
+  </script>
+</body>
+</html>
